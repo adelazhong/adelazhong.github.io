@@ -66,8 +66,9 @@ University Service:
 
 Conference Service:
 
+- Member of the Steering Committee, Special Interest Group on Collaboration Infrastructure, Human Interface Society
 - Web & Media Co-Chair, ICADL 2020
 
-日本語：https://researchmap.jp/ying_zhong　
+日本語：https://researchmap.jp/ying_zhong
 
 

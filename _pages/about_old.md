@@ -10,7 +10,7 @@ redirect_from:
 
 ## About
 
-My name is Ying Zhong(鍾穎）. I am an Assistant Professor at Tsukuba University of Technology in Japan. I am also a Visiting Researcher and a Part-time Lecturer at the University of Tsukuba.
+My name is Ying Zhong(鍾穎). I am an Assistant Professor at Tsukuba University of Technology in Japan. I am also a Visiting Researcher and a Part-time Lecturer at the University of Tsukuba.
 
 My research focuses on accessibility and human-centered AI,
 aiming to support everyday communication and safety for diverse users,
